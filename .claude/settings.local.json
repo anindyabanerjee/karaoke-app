@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up:*)",
+      "Bash(docker compose:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where python3:*)",
+      "Bash(where python:*)",
+      "Bash(where py:*)",
+      "Bash(where uvicorn:*)",
+      "Bash(py -3 --version)",
+      "Bash(py --version)",
+      "Bash(py -3 -m uvicorn --version)",
+      "Bash(py -3 -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(C:/Python314/python.exe -m uvicorn --version)",
+      "Read(//c/Python314/Scripts/**)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker-compose ps:*)"
+    ]
+  }
+}
